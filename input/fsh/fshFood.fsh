@@ -211,7 +211,7 @@ Usage: #example
 * agent[+].type = http://terminology.hl7.org/CodeSystem/provenance-participant-type#author
 * agent[=].who = Reference(http:///example.org/Practitioner/ex-practitioner)
 * activity = http://terminology.hl7.org/CodeSystem/v3-ActReason#FIXDATA
-* authorization.concept = http://terminology.hl7.org/CodeSystem/v3-ActReason#PATSFTY
+* authorization = http://terminology.hl7.org/CodeSystem/v3-ActReason#PATSFTY
 * why = "Corrected immunization record to reflect accurate vaccine information."
 * entity[removalEntry].role = #removal
 * entity[removalEntry].what = Reference(Immunization/ex-immunization-wrong)
@@ -259,7 +259,7 @@ Usage: #example
 * agent[+].who = Reference(http:///example.org/Device/ex-ai-system)
 * agent[=].type = http://terminology.hl7.org/CodeSystem/provenance-participant-type#verifier 
 * activity = http://terminology.hl7.org/CodeSystem/v3-ActReason#FIXDATA
-* authorization.concept = http://terminology.hl7.org/CodeSystem/v3-ActReason#HQUALIMP
+* authorization = http://terminology.hl7.org/CodeSystem/v3-ActReason#HQUALIMP
 * why = "AI system detected an inconsistency in the food allergy Observation data should have been an AllergyIntolerance."
 * entity[removalEntry].role = #removal
 * entity[removalEntry].what = Reference(Observation/ex-observation-food)
@@ -280,7 +280,7 @@ Usage: #example
 * agent[+].who = Reference(http:///example.org/Device/ex-ai-system)
 * agent[=].type = http://terminology.hl7.org/CodeSystem/provenance-participant-type#verifier
 * activity = http://terminology.hl7.org/CodeSystem/v3-ActReason#FIXDATA
-* authorization.concept = http://terminology.hl7.org/CodeSystem/v3-ActReason#HQUALIMP
+* authorization = http://terminology.hl7.org/CodeSystem/v3-ActReason#HQUALIMP
 * why = "AI system detected duplicate allergy information between Observation and AllergyIntolerance resources."
 * entity[removalEntry].role = #removal
 * entity[removalEntry].what = Reference(Observation/ex-observation-food)
@@ -355,7 +355,7 @@ Usage: #example
 * agent[+].type = http://terminology.hl7.org/CodeSystem/extra-security-role-type#datasubject
 * agent[=].who = Reference(Patient/ex-patient)
 * activity = http://terminology.hl7.org/CodeSystem/v3-ActReason#FIXDATA
-* authorization.concept = http://terminology.hl7.org/CodeSystem/v3-ActReason#PATSFTY
+* authorization = http://terminology.hl7.org/CodeSystem/v3-ActReason#PATSFTY
 * why = "Patient requested correction of birth date."
 * entity[revisionEntry].role = #revision
 * entity[revisionEntry].what = Reference(Patient/ex-patient)
@@ -383,8 +383,8 @@ Usage: #example
 * recorded = "2024-06-01T18:00:00Z"
 * agent[+].type = http://terminology.hl7.org/CodeSystem/extra-security-role-type#datasubject
 * agent[=].who = Reference(Patient/ex-patient)
-* authorization.concept = http://terminology.hl7.org/CodeSystem/v3-ActReason#PATRQT
-* authorization.concept.text = "GDPR-ART17-ERASURE"
+* authorization = http://terminology.hl7.org/CodeSystem/v3-ActReason#PATRQT
+* authorization.text = "GDPR-ART17-ERASURE"
 * patient = Reference(Patient/ex-patient)
 * basedOn[+] = Reference(https://example.org/DocumentReference/ex-data-erasure-request)
 * why = "Patient requested erasure of their data."
@@ -421,7 +421,7 @@ Usage: #example
 * agent[+].type = http://snomed.info/sct#224547003
 * agent[=].who = Reference(http://example.org/Practitioner/ex-medical-records-officer )
 * activity = http://terminology.hl7.org/CodeSystem/v3-ActReason#FIXDATA
-* authorization.concept = http://terminology.hl7.org/CodeSystem/v3-ActReason#_ActHealthInformationManagementReason
+* authorization = http://terminology.hl7.org/CodeSystem/v3-ActReason#_ActHealthInformationManagementReason
 /* R4 */
 //* activity.text = "Medical Records Retention Policy Compliance - Data Age"
 /* R4 */
@@ -520,7 +520,7 @@ Usage: #example
 * agent[=].who = Reference(http:///example.org/Practitioner/ex-practitioner)
 * activity = http://terminology.hl7.org/CodeSystem/v3-ActReason#MDATA
 //* activity.text = "Merge Patient Records that were matched by SSN and confirmed by review, with the data linked to the non-surviving patient is also fixed up to point at the surviving patient."
-* authorization.concept = http://terminology.hl7.org/CodeSystem/v3-ActReason#HQUALIMP
+* authorization = http://terminology.hl7.org/CodeSystem/v3-ActReason#HQUALIMP
 * why = "Merge Patient Records that were matched by SSN and confirmed by review, with the data linked to the non-surviving patient is also fixed up to point at the surviving patient."
 * patient = Reference(Patient/ex-patient-1)
 * entity[+].role = #removal
